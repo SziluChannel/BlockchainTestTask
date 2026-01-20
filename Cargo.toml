@@ -1,0 +1,12 @@
+[package]
+name = "blokklanc_test_task"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-governor = "0.10.0"
+actix-web = "4.12.1"
+hex = "0.4.3"
+serde = { version = "1.0.228", features = ["derive"] }
+subxt = "0.44.2"
+tokio = { version = "1.49.0", features = ["full"] }
